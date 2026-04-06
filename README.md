@@ -1,8 +1,10 @@
-# Hawtio Sample Plugin
+# Hawtio Sample Plugin (pnpm)
 
 [![Build](https://github.com/hawtio/hawtio-sample-plugin-pnpm/actions/workflows/build.yml/badge.svg)](https://github.com/hawtio/hawtio-sample-plugin-pnpm/actions/workflows/build.yml)
 
 This sample demonstrates how to write and use a custom plugin with [Hawtio v5](https://github.com/hawtio/hawtio) in a Spring Boot application.
+
+This repository uses [pnpm](https://pnpm.io/) instead of yarn as the package manager for the frontend project.
 
 ## Key components
 
@@ -28,7 +30,7 @@ mvn clean install
 Building the frontend project can take time, so if you build it once and make no changes on the project afterwards, you can speed up the whole build by skipping the frontend part next time.
 
 ```console
-mvn install -Dskip.yarn
+mvn install -Dskip.pnpm
 ```
 
 ### Run
@@ -36,7 +38,7 @@ mvn install -Dskip.yarn
 Run with:
 
 ```console
-mvn spring-boot:run -Dskip.yarn
+mvn spring-boot:run -Dskip.pnpm
 ```
 
 You can access the Hawtio console with the sample plugin at: <http://localhost:8080/hawtio/>
@@ -45,21 +47,21 @@ You can access the Hawtio console with the sample plugin at: <http://localhost:8
 
 You could run `mvn install` or `mvn spring-boot:run` every time to incrementally develop the `sample-plugin` frontend project while checking its behaviour in the browser. But this is not suitable for running the fast development feedback cycle.
 
-As shown below, a faster development cycle can be achieved by directly running the `sample-plugin` frontend project itself in development mode with `yarn start`, while starting the main Spring Boot application on the backend.
+As shown below, a faster development cycle can be achieved by directly running the `sample-plugin` frontend project itself in development mode with `pnpm start`, while starting the main Spring Boot application on the backend.
 
 ### Development
 
 To develop the plugin, firstly launch the main Spring Boot application on the backend:
 
 ```console
-mvn spring-boot:run -Dskip.yarn
+mvn spring-boot:run -Dskip.pnpm
 ```
 
 Then start the plugin project in development mode:
 
 ```console
 cd sample-plugin
-yarn start
+pnpm start
 ```
 
 Now you should be able to preview the plugins under development at <http://localhost:3001/hawtio/>. However, since it still hasn't been connected to a backend JVM, you can only test plugins that don't require the JMX MBean tree.
