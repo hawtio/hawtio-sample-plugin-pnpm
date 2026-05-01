@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@hawtio/react':
-        specifier: ^2.0.0
-        version: 2.0.0(865d52ac1ead81c801f226a57fa50885)
+        specifier: ^2.2.0
+        version: 2.2.0(865d52ac1ead81c801f226a57fa50885)
       '@patternfly/react-charts':
         specifier: ^8.4.1
         version: 8.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(victory-area@37.3.6(react@18.3.1))(victory-axis@37.3.6(react@18.3.1))(victory-bar@37.3.6(react@18.3.1))(victory-box-plot@37.3.6(react@18.3.1))(victory-chart@37.3.6(react@18.3.1))(victory-core@37.3.6(react@18.3.1))(victory-create-container@37.3.6(react@18.3.1))(victory-cursor-container@37.3.6(react@18.3.1))(victory-group@37.3.6(react@18.3.1))(victory-legend@37.3.6(react@18.3.1))(victory-line@37.3.6(react@18.3.1))(victory-pie@37.3.6(react@18.3.1))(victory-scatter@37.3.6(react@18.3.1))(victory-stack@37.3.6(react@18.3.1))(victory-tooltip@37.3.6(react@18.3.1))(victory-voronoi-container@37.3.6(react@18.3.1))(victory-zoom-container@37.3.6(react@18.3.1))
@@ -284,8 +284,8 @@ packages:
   '@hawtio/camel-model@4.18.1':
     resolution: {integrity: sha512-lNUvozna+fdQpWV6rHnaTT9HozYgn2XzKPH07Lp8moupBGB5TecvHp7NINWdXbRykN/L61/JLZ5+V+at+PnGaw==}
 
-  '@hawtio/react@2.0.0':
-    resolution: {integrity: sha512-KxEsVXFWKsXLdpD2sXgIOZG32Ws4eZ1fCajZawUCR8Qgul+lGmUa7oNPbKP59sUubl2K6TpP37G5AkdWSBjalw==}
+  '@hawtio/react@2.2.0':
+    resolution: {integrity: sha512-JYpYxLRrqgdjz5xh2gZcSL4TxhLAe8OY1NNFIf5BA4B5DeMRv7Q0+5sGcU0r51zx87qqT0mwNPgl5p6NoLCFsg==}
     engines: {node: '>=18'}
     peerDependencies:
       '@patternfly/react-charts': ^8
@@ -394,8 +394,8 @@ packages:
     resolution: {integrity: sha512-JHm87k7bA33hpBngtU8h6UBub/fqqA9uXfw+21j5Hmk7ooPHlboRNxHq0JcMtC+n8VJGP1mcfnD3Mk+XKe1oSw==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  '@jolokia.js/simple@2.5.0':
-    resolution: {integrity: sha512-F9k6G1J1vnrVDg3mBfWdpj+yuo86DBEf+pIWZstt/IYnC52dyBW3yTHYC9Mq57sdeVG98JjoGEdY8+w7ckvWrQ==}
+  '@jolokia.js/simple@2.6.0':
+    resolution: {integrity: sha512-EK/D0ZP2Ybj1pQ0rLsWwG3YRdogzuSfTrbO5ksLDTGrpBahEZPcVPK9P0PQtwrF3fPheekLp4HgzV7w7akqXYg==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -849,8 +849,8 @@ packages:
   '@swc/types@0.1.26':
     resolution: {integrity: sha512-lyMwd7WGgG79RS7EERZV3T8wMdmPq3xwyg+1nmAM64kIhx5yl+juO2PYIHb7vTiPgPCj8LYjsNV2T5wiQHUEaw==}
 
-  '@thumbmarkjs/thumbmarkjs@1.7.6':
-    resolution: {integrity: sha512-ihqi09j7u7GZxinCIfPlGweSf4zdYC7f7eyQvm6yn/kbf3sMyejF5mQBNubY798SimY+tD6BTdUhBYryinxmug==}
+  '@thumbmarkjs/thumbmarkjs@1.8.1':
+    resolution: {integrity: sha512-9cX/mC9gC0a4Kr2ZSPO9MR9azangLiD0ANQmvQ/YCqBuinT56phyYg5u97+f5IYx9/4BH9qOXj0oyAnoxrJorA==}
 
   '@tybys/wasm-util@0.10.1':
     resolution: {integrity: sha512-9tTaPJLSiejZKx+Bmog4uSubteqTvFrVrURwkmHixBo0G4seD0zUxp98E1DzUBJxLQ3NPwXrGKDiVjwx/DpPsg==}
@@ -1817,8 +1817,8 @@ packages:
     resolution: {integrity: sha512-GrwoxYN+uWlzO8uhUXRl0P+kHE4GtVPfYzVLcUxPL7KNdHKj66vvlhiweIHqYYXWlw+T8iLMp42Lm67ghw4WMQ==}
     engines: {node: '>= 4'}
 
-  dompurify@3.3.3:
-    resolution: {integrity: sha512-Oj6pzI2+RqBfFG+qOaOLbFXLQ90ARpcGG6UePL82bJLtdsa6CYJD7nmiU8MW9nQNOtCHV3lZ/Bzq1X0QYbBZCA==}
+  dompurify@3.4.2:
+    resolution: {integrity: sha512-lHeS9SA/IKeIFFyYciHBr2n0v1VMPlSj843HdLOwjb2OxNwdq9Xykxqhk+FE42MzAdHvInbAolSE4mhahPpjXA==}
 
   domutils@2.8.0:
     resolution: {integrity: sha512-w96Cjofp72M5IIhpjgobBimYEfoPjx1Vx0BSX9P30WBdZW2WIKU0T1Bd0kz2eNZ9ikjKgHbEyKx8BB6H1L3h3A==}
@@ -2513,8 +2513,8 @@ packages:
       node-notifier:
         optional: true
 
-  jolokia.js@2.5.0:
-    resolution: {integrity: sha512-VEB73q3Las9E0voyg4ifQFvf6CtPADYmXETB2XV9GtIUpB6VuZveDLqrXU7FM8UznOWHy6MOz9b6bogf2vrDPA==}
+  jolokia.js@2.6.0:
+    resolution: {integrity: sha512-O3JmhVnFN088xPjmqMDohUspu16qYSwSbOva40msWmqtp5ht70sFvd1wjCT06ARVaIzOLcno4hUIi9omB4HBig==}
 
   js-logger@1.6.1:
     resolution: {integrity: sha512-yTgMCPXVjhmg28CuUH8CKjU+cIKL/G+zTu4Fn4lQxs8mRFH/03QTNvEFngcxfg/gRDiQAOoyCKmMTOm9ayOzXA==}
@@ -2549,8 +2549,8 @@ packages:
     resolution: {integrity: sha512-+KJGIyHgkGuIq3IEBNftfhW/LfWhXUIY6OmyVWjliu5KH1y0fw7VQ8YndE2O4qZdMSd9SqbnC8GOcZEy0Om7sA==}
     engines: {node: '>=18'}
 
-  keycloak-js@26.2.3:
-    resolution: {integrity: sha512-widjzw/9T6bHRgEp6H/Se3NCCarU7u5CwFKBcwtu7xfA1IfdZb+7Q7/KGusAnBo34Vtls8Oz9vzSqkQvQ7+b4Q==}
+  keycloak-js@26.2.4:
+    resolution: {integrity: sha512-PnXpR3ubETGOt0B/Qt2lxmPbkZr5bc3vlQsOqDoTPPQsZRp7JjhTKxlJ187uWh8qJhvBab6Gsjb06a8ayOPfuw==}
 
   kind-of@6.0.3:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
@@ -2825,8 +2825,8 @@ packages:
   nth-check@2.1.1:
     resolution: {integrity: sha512-lqjrjmaOoAnWfMmBPL+XNnynZh2+swxiX3WUE0s4yEHI6m+AwrK2UZOimIRl3X/4QctVqS8AiZjFqyOGrMXb/w==}
 
-  oauth4webapi@3.8.5:
-    resolution: {integrity: sha512-A8jmyUckVhRJj5lspguklcl90Ydqk61H3dcU0oLhH3Yv13KpAliKTt5hknpGGPZSSfOwGyraNEFmofDYH+1kSg==}
+  oauth4webapi@3.8.6:
+    resolution: {integrity: sha512-iwemM91xz8nryHti2yTmg5fhyEMVOkOXwHNqbvcATjyajb5oQxCQzrNOA6uElRHuMhQQTKUyFKV9y/CNyg25BQ==}
 
   object-assign@4.1.1:
     resolution: {integrity: sha512-rJgTQnkUnH1sFw8yT6VSU3zD3sWmu6sZhIseY8VX+GRu3P6F7Fu+JNDoXfklElbLJSnc3FUQHVe4cU5hj+BcUg==}
@@ -3551,6 +3551,7 @@ packages:
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   v8-to-istanbul@9.3.0:
@@ -4134,11 +4135,11 @@ snapshots:
 
   '@hawtio/camel-model@4.18.1': {}
 
-  '@hawtio/react@2.0.0(865d52ac1ead81c801f226a57fa50885)':
+  '@hawtio/react@2.2.0(865d52ac1ead81c801f226a57fa50885)':
     dependencies:
       '@hawtio/camel-model-v4_14': '@hawtio/camel-model@4.14.5'
       '@hawtio/camel-model-v4_18': '@hawtio/camel-model@4.18.1'
-      '@jolokia.js/simple': 2.5.0
+      '@jolokia.js/simple': 2.6.0
       '@module-federation/utilities': 3.1.83(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(webpack@5.105.4)
       '@monaco-editor/react': 4.7.0(monaco-editor@0.52.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@patternfly/react-charts': 8.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(victory-area@37.3.6(react@18.3.1))(victory-axis@37.3.6(react@18.3.1))(victory-bar@37.3.6(react@18.3.1))(victory-box-plot@37.3.6(react@18.3.1))(victory-chart@37.3.6(react@18.3.1))(victory-core@37.3.6(react@18.3.1))(victory-create-container@37.3.6(react@18.3.1))(victory-cursor-container@37.3.6(react@18.3.1))(victory-group@37.3.6(react@18.3.1))(victory-legend@37.3.6(react@18.3.1))(victory-line@37.3.6(react@18.3.1))(victory-pie@37.3.6(react@18.3.1))(victory-scatter@37.3.6(react@18.3.1))(victory-stack@37.3.6(react@18.3.1))(victory-tooltip@37.3.6(react@18.3.1))(victory-voronoi-container@37.3.6(react@18.3.1))(victory-zoom-container@37.3.6(react@18.3.1))
@@ -4148,16 +4149,16 @@ snapshots:
       '@patternfly/react-styles': 6.4.0
       '@patternfly/react-table': 6.4.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@patternfly/react-tokens': 6.4.0
-      '@thumbmarkjs/thumbmarkjs': 1.7.6
+      '@thumbmarkjs/thumbmarkjs': 1.8.1
       dagre: 0.8.5
-      dompurify: 3.3.3
+      dompurify: 3.4.2
       eventemitter3: 5.0.4
-      jolokia.js: 2.5.0
+      jolokia.js: 2.6.0
       js-logger: 1.6.1
       jwt-decode: 4.0.0
-      keycloak-js: 26.2.3
+      keycloak-js: 26.2.4
       monaco-editor: 0.52.2
-      oauth4webapi: 3.8.5
+      oauth4webapi: 3.8.6
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-markdown: 10.1.0(@types/react@18.3.28)(react@18.3.1)
@@ -4370,9 +4371,9 @@ snapshots:
       '@types/yargs': 17.0.35
       chalk: 4.1.2
 
-  '@jolokia.js/simple@2.5.0':
+  '@jolokia.js/simple@2.6.0':
     dependencies:
-      jolokia.js: 2.5.0
+      jolokia.js: 2.6.0
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -4874,7 +4875,7 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@thumbmarkjs/thumbmarkjs@1.7.6': {}
+  '@thumbmarkjs/thumbmarkjs@1.8.1': {}
 
   '@tybys/wasm-util@0.10.1':
     dependencies:
@@ -5880,7 +5881,7 @@ snapshots:
     dependencies:
       domelementtype: 2.3.0
 
-  dompurify@3.3.3:
+  dompurify@3.4.2:
     optionalDependencies:
       '@types/trusted-types': 2.0.7
 
@@ -6808,7 +6809,7 @@ snapshots:
       - supports-color
       - ts-node
 
-  jolokia.js@2.5.0: {}
+  jolokia.js@2.6.0: {}
 
   js-logger@1.6.1: {}
 
@@ -6831,7 +6832,7 @@ snapshots:
 
   jwt-decode@4.0.0: {}
 
-  keycloak-js@26.2.3: {}
+  keycloak-js@26.2.4: {}
 
   kind-of@6.0.3: {}
 
@@ -7210,7 +7211,7 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  oauth4webapi@3.8.5: {}
+  oauth4webapi@3.8.6: {}
 
   object-assign@4.1.1: {}
 
