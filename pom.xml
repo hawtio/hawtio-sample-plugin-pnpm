@@ -18,7 +18,7 @@
     <spring-boot-version>4.0.5</spring-boot-version>
     <node-version>v24.14.1</node-version>
     <pnpm-version>v10.33.0</pnpm-version>
-    <frontend-maven-plugin-version>2.0.0</frontend-maven-plugin-version>
+    <frontend-maven-plugin-version>2.0.1</frontend-maven-plugin-version>
     <maven-clean-plugin-version>3.5.0</maven-clean-plugin-version>
   </properties>
 
